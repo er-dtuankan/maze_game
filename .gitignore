@@ -1,0 +1,7 @@
+# Ignore built executables
+*.exe
+
+# Ignore VS Code build caches/databases
+.vscode/ipch/
+.vscode/browse.vc.db
+*.log
